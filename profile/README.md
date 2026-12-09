@@ -1,6 +1,6 @@
 ## Welcome!
 
-This org is the primary location for curriculum and code repositories created and used by the instructors and participants in Cohort 23 of the Deep Dive [_Data Science_and Applied Generative AI](https://deepdivecoding.com/data-science/) bootcamp.
+This org is the primary location for curriculum and code repositories created and used by the instructors and participants in Cohort 23 of the Deep Dive [Data Science_and Applied Generative AI](https://deepdivecoding.com/data-science/) bootcamp.
 
 If you are seeing this text, then you are either:
 
